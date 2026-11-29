@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A practical HTML website demonstrating document structure, navigation, semantic content and accessible forms.">
+    <title>My Website | HTML Practical Assessment</title>
+</head>
+<body>
+
+    <header>
+        <h1>My Website</h1>
+        <p>Learning and building with HTML.</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome</h2>
+
+            <p>
+                Welcome to my website. This project demonstrates
+                my understanding of HTML document structure,
+                semantic elements and accessibility.
+            </p>
+
+            <figure>
+                <img
+                    src="me.jpg"
+                    alt="Portrait of the website owner."
+                    width="300"
+                >
+                <figcaption>About the website owner.</figcaption>
+            </figure>
+        </section>
+
+        <section id="about">
+            <h2>Frontend Development</h2>
+
+            <p>
+                Frontend development involves building the part
+                of an application users interact with.
+            </p>
+
+            <p>Things frontend developers learn:</p>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <article>
+                <h3>HTML Practical Assessment</h3>
+
+                <p>
+                    A project demonstrating HTML document creation,
+                    semantic navigation, structured content and
+                    accessible forms.
+                </p>
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Name:</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        minlength="3"
+                        maxlength="80"
+                        required
+                    >
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                    >
+                    <br><br>
+
+                    <label for="phone">Phone:</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        maxlength="20"
+                        required
+                    >
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Message Information</legend>
+
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="general">General Enquiry</option>
+                        <option value="project">Project Discussion</option>
+                        <option value="collaboration">Collaboration</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="message">Message:</label>
+                    <br>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        cols="40"
+                        minlength="10"
+                        maxlength="1000"
+                        required
+                    ></textarea>
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+            <p>
+                You can also
+                <a href="mailto:hello@example.com">send an email</a>.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Website. All rights reserved.</p>
+        <a href="#home">Back to top</a>
+    </footer>
+
+</body>
+</html>
